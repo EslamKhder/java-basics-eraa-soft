@@ -1,4 +1,4 @@
-package classes;
+package classes.v1;
 // class start upper Student
 // class start upper StudentSchool
 // class start upper PrivateStudentSchool
@@ -11,25 +11,25 @@ public class Student {
     private String name;
     private Float age;
 
-    public void setId(int value){ // 1 2 3
-        if (value < 1){
+    public void setId(int id){ // 5
+        if (id < 1){
             System.out.println("invalid id");
         } else {
-            id = value;
+            this.id = id;
         }
     }
 
-    public void setName(String value){  // "asmaa"
-        if (value.length() < 3) {
+    public void setName(String name){  // "asmaa"
+        if (name.length() < 3) {
             System.out.println("invalid name");
         } else {
-            name = value;
+            this.name = name;
         }
     }
 
-    public void setAge(float value){
-        if (value >= 15 && value <= 35) {
-            age = value;
+    public void setAge(float age){
+        if (age >= 15 && age <= 35) {
+            this.age = age;
             return;
         }
 

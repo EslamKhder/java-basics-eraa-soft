@@ -1,41 +1,37 @@
 package main;
 
-import classes.Student;
-import classes.Teacher;
+
+import classes.v2.*;
+import classes.v3.Player;
 
 public class Main {
     public static void main(String[] args) {
+//        BaseEntity baseEntity = new BaseEntity();
+        
+//        Player player = new Player();
+//        player.setId(1);
+//        player.setName("ahmed");
+//
+//        System.out.println("ID: " + player.getId());
+//        System.out.println("Name: " + player.getName());
 
-        Student student = new Student();
 
-        student.setId(-5);
-        student.setName("ss");
-        student.setAge(-2.5F);
-//        student.id =  -5;
-//        student.name = "ss";
-//        student.age = -2.5F;
 
-        student.print();
+//        Teacher teacher = new Teacher(true);
+
+
+//        Student student1 = new Student();
+//        //////////
+
+        //Student student2 = new Student(1,"osama", 25F);
+
 
 //        Student student = new Student();
-//        student.id = 1;
-//        student.name = "ahmed";
-//        student.age = 15.5F;
-//
-//        student.print();
+//        student.set
+//        Teacher teacher = new Teacher();
+//        teacher.set
+//        Employee employee = new Employee();
+//        employee.set
 
-
-        /*
-        *
-        *     Teacher teacher1 = new Teacher();
-        teacher1.printData();
-
-
-        System.out.println("---------");
-
-        Teacher teacher2 = new Teacher();
-        teacher2.printData();
-
-        * */
     }
 }

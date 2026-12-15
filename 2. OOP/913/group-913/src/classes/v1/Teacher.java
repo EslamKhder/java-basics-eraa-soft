@@ -1,4 +1,4 @@
-package classes;
+package classes.v1;
 
 public class Teacher {
     private int id  = 1;
